@@ -404,6 +404,7 @@ The application is deployed and running on Railway:
 - **API Documentation**: [https://be-mini-guestbook-app-production.up.railway.app/api-docs](https://be-mini-guestbook-app-production.up.railway.app/api-docs)
 
 **Deployment Process:**
+
 1. **Connect GitHub repository** to Railway
 2. **Set environment variables** in Railway dashboard
 3. **Deploy automatically** on git push to main branch
