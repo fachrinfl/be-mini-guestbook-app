@@ -19,7 +19,7 @@ const options = {
       {
         url:
           process.env.NODE_ENV === "production"
-            ? "https://your-production-url.com"
+            ? "https://be-mini-guestbook-app-production.up.railway.app"
             : "http://localhost:3001",
         description:
           process.env.NODE_ENV === "production"
