@@ -6,26 +6,32 @@ A comprehensive Express.js TypeScript backend API for the Mini Guestbook App wit
 
 ### API Documentation
 
-- **Swagger UI**: [http://localhost:3001/api-docs](http://localhost:3001/api-docs)
-- **Health Check**: [http://localhost:3001/health](http://localhost:3001/health)
+- **Swagger UI**: [https://be-mini-guestbook-app-production.up.railway.app/api-docs](https://be-mini-guestbook-app-production.up.railway.app/api-docs) (Production)
+- **Health Check**: [https://be-mini-guestbook-app-production.up.railway.app/health](https://be-mini-guestbook-app-production.up.railway.app/health) (Production)
+- **Frontend**: [https://fe-mini-guestbook-app-production.up.railway.app/](https://fe-mini-guestbook-app-production.up.railway.app/) (Production)
 
 ### Demo Endpoints
 
 Test the API with these sample requests:
 
 ```bash
-# Create a new event
-curl -X POST http://localhost:3001/api/events \
+# Create a new event (Production)
+curl -X POST https://be-mini-guestbook-app-production.up.railway.app/api/events \
   -H "Content-Type: application/json" \
   -d '{"name": "Tech Conference 2024"}'
 
-# Get event details
-curl -X GET http://localhost:3001/api/events/{eventId}
+# Get event details (Production)
+curl -X GET https://be-mini-guestbook-app-production.up.railway.app/api/events/{eventId}
 
-# Add a guest
-curl -X POST http://localhost:3001/api/events/{eventId}/guests \
+# Add a guest (Production)
+curl -X POST https://be-mini-guestbook-app-production.up.railway.app/api/events/{eventId}/guests \
   -H "Content-Type: application/json" \
   -d '{"name": "John Doe", "gender": "MALE"}'
+
+# Development endpoints (localhost:3001)
+curl -X POST http://localhost:3001/api/events \
+  -H "Content-Type: application/json" \
+  -d '{"name": "Tech Conference 2024"}'
 ```
 
 ## ✨ Features
@@ -391,8 +397,13 @@ interface AnalyticsData {
 
 ### Railway Deployment
 
-The application is optimized for Railway deployment:
+The application is deployed and running on Railway:
 
+- **Backend URL**: [https://be-mini-guestbook-app-production.up.railway.app](https://be-mini-guestbook-app-production.up.railway.app)
+- **Frontend URL**: [https://fe-mini-guestbook-app-production.up.railway.app](https://fe-mini-guestbook-app-production.up.railway.app)
+- **API Documentation**: [https://be-mini-guestbook-app-production.up.railway.app/api-docs](https://be-mini-guestbook-app-production.up.railway.app/api-docs)
+
+**Deployment Process:**
 1. **Connect GitHub repository** to Railway
 2. **Set environment variables** in Railway dashboard
 3. **Deploy automatically** on git push to main branch
