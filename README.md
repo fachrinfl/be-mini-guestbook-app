@@ -2,7 +2,7 @@
 
 A comprehensive Express.js TypeScript backend API for the Mini Guestbook App with PostgreSQL database, WebSocket support, and real-time analytics. Designed for event management with automatic completion, guest tracking, and comprehensive reporting.
 
-## 🚀 Quick Start
+## Quick Start
 
 ### API Documentation
 
@@ -34,7 +34,7 @@ curl -X POST http://localhost:3001/api/events \
   -d '{"name": "Tech Conference 2024"}'
 ```
 
-## ✨ Features
+## Features
 
 ### Core Business Features
 
@@ -54,7 +54,7 @@ curl -X POST http://localhost:3001/api/events \
 - **Security**: Helmet for security headers, CORS configuration, and input validation
 - **Error Handling**: Centralized error handling with custom error types and logging
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 src/
@@ -86,7 +86,7 @@ prisma/
 - **Data Access Layer**: Prisma ORM with PostgreSQL database
 - **Real-time Layer**: Socket.IO for WebSocket communication
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Runtime**: Node.js 18+ with TypeScript
 - **Framework**: Express.js with custom middleware
@@ -96,7 +96,7 @@ prisma/
 - **Validation**: Custom validation middleware with comprehensive error handling
 - **Security**: Helmet, CORS, and input sanitization
 
-## 📋 API Endpoints
+## API Endpoints
 
 ### Event Management
 
@@ -132,7 +132,7 @@ Connect to `/analytics?eventId={eventId}` for real-time updates:
 - **`event_completed`**: When an event is completed
 - **`guests_reset`**: When all guests are reset
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 
@@ -200,7 +200,7 @@ CORS_ORIGIN=http://localhost:3000
 AUTO_COMPLETE_INTERVAL=3600000
 ```
 
-## 🗄️ Database Schema
+## Database Schema
 
 ### Event Model
 
@@ -244,7 +244,7 @@ enum Gender {
 }
 ```
 
-## 🌱 Seed Data
+## Seed Data
 
 The application includes a comprehensive seed script that populates the database with sample data for development and testing.
 
@@ -315,7 +315,7 @@ curl -X POST http://localhost:3001/api/events/{eventId}/guests \
   -d '{"name": "Test Guest", "gender": "MALE"}'
 ```
 
-## 🔧 Development
+## Development
 
 ### Available Scripts
 
@@ -363,7 +363,7 @@ npm run dev
 - **Types**: TypeScript interfaces and enums
 - **Config**: Application configuration and Swagger setup
 
-## 🔄 Auto-completion System
+## Auto-completion System
 
 Events are automatically completed after 24 hours via a background cron job:
 
@@ -372,7 +372,7 @@ Events are automatically completed after 24 hours via a background cron job:
 - **Actions**: Updates status to `COMPLETED` and sets `completedAt` timestamp
 - **Notifications**: Broadcasts completion via WebSocket to connected clients
 
-## 📊 Real-time Features
+## Real-time Features
 
 ### WebSocket Integration
 
@@ -393,7 +393,7 @@ interface AnalyticsData {
 }
 ```
 
-## 🚀 Production Deployment
+## Production Deployment
 
 ### Railway Deployment
 
@@ -429,7 +429,7 @@ AUTO_COMPLETE_INTERVAL=3600000
 npm run db:push
 ```
 
-## 🔒 Security Features
+## Security Features
 
 - **Input Validation**: Comprehensive validation for all API inputs
 - **SQL Injection Protection**: Prisma ORM with parameterized queries
@@ -437,14 +437,14 @@ npm run db:push
 - **Security Headers**: Helmet middleware for security headers
 - **Error Handling**: Secure error responses without sensitive data exposure
 
-## 📈 Performance Optimizations
+## Performance Optimizations
 
 - **Database Indexing**: Optimized indexes for event and guest queries
 - **Connection Pooling**: Prisma connection pooling for database efficiency
 - **WebSocket Optimization**: Efficient real-time updates with room-based broadcasting
 - **Memory Management**: Proper cleanup of WebSocket connections and intervals
 
-## 🧪 Testing
+## Testing
 
 ### Manual Testing
 
@@ -478,7 +478,7 @@ Use a WebSocket client to connect to:
 ws://localhost:3001/analytics?eventId={eventId}
 ```
 
-## 📝 API Documentation
+## API Documentation
 
 The complete API documentation is available at `/api-docs` when the server is running. It includes:
 
@@ -487,7 +487,7 @@ The complete API documentation is available at `/api-docs` when the server is ru
 - **Schema Definitions**: Detailed data models and validation rules
 - **Error Codes**: Complete error response documentation
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
